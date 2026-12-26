@@ -1,0 +1,8 @@
+---
+description: "Detect failed sign-ins from risky IPs"
+mitre_technique: "T1078"
+author: "example-author"
+---
+SigninLogs
+| where ResultType != "0"
+| limit 100

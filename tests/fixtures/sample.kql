@@ -1,0 +1,5 @@
+---
+description: "Sample query for CLI integration tests"
+author: "test"
+---
+SecurityEvent | limit 10
